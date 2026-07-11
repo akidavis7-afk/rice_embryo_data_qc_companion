@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software repository if reused."
+title: "Rice embryo data-QC companion"
+type: software
+authors:
+  - family-names: "Garcia"
+    given-names: "Jennifer"
+version: 0.1.0
+date-released: 2026-07-08

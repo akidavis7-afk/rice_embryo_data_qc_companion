@@ -1,0 +1,16 @@
+ortholog_group,species,gene_id,identity_percent,query_coverage_percent
+OG_001_OSH1,Oryza_sativa,Oryza_sativa_OSH1,92,98
+OG_001_OSH1,Oryza_rufipogon,Oryza_rufipogon_OSH1,85,95
+OG_001_OSH1,Zea_mays,Zea_mays_OSH1,78,92
+OG_001_OSH1,Brachypodium_distachyon,Brachypodium_distachyon_OSH1,71,89
+OG_002_OsWOX3A,Oryza_sativa,Oryza_sativa_OsWOX3A,91,98
+OG_002_OsWOX3A,Oryza_rufipogon,Oryza_rufipogon_OsWOX3A,84,95
+OG_002_OsWOX3A,Zea_mays,Zea_mays_OsWOX3A,77,92
+OG_002_OsWOX3A,Brachypodium_distachyon,Brachypodium_distachyon_OsWOX3A,70,89
+OG_003_OsBBM1,Oryza_sativa,Oryza_sativa_OsBBM1,90,98
+OG_003_OsBBM1,Oryza_rufipogon,Oryza_rufipogon_OsBBM1,83,95
+OG_003_OsBBM1,Zea_mays,Zea_mays_OsBBM1,76,92
+OG_004_OsMPK6,Oryza_sativa,Oryza_sativa_OsMPK6,89,98
+OG_004_OsMPK6,Oryza_rufipogon,Oryza_rufipogon_OsMPK6,82,95
+OG_004_OsMPK6,Zea_mays,Zea_mays_OsMPK6,42,92
+OG_004_OsMPK6,Brachypodium_distachyon,Brachypodium_distachyon_OsMPK6,68,89

@@ -1,0 +1,39 @@
+metadata:
+  minimum_replicates: 3
+
+comparison:
+  group_column: genotype
+  group_a: axis_mutant
+  group_b: WT
+  filters:
+    species: Oryza_sativa
+    stage: early_embryo
+    axis_region: apical
+
+primer_qc:
+  min_length: 18
+  max_length: 25
+  min_gc_percent: 35
+  max_gc_percent: 65
+  max_homopolymer: 4
+  max_pair_tm_spread_c: 5
+
+ortholog_qc:
+  expected_species:
+    - Oryza_sativa
+    - Oryza_rufipogon
+    - Zea_mays
+    - Brachypodium_distachyon
+  min_identity_percent: 50
+  min_query_coverage_percent: 75
+
+plots:
+  marker_genes:
+    - OSH1
+    - OsWOX3A
+    - OsBBM1
+    - OsBBM3
+    - OsMPK6
+    - OsMADS29
+    - ACT1
+    - UBQ5
